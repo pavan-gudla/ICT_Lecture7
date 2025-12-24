@@ -1,1 +1,1 @@
-ICT Lecture 7 Repository.
+ICT Lecture 7 – Git Version Control
